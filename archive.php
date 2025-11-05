@@ -16,7 +16,7 @@ list( $dfb_var_post_id, $dfb_fields, $dfb_option_fields ) = DivsFlow::defaults()
 ?>
 <section id="hero-section" class="hero-section hero-section-default">
 	<!-- Hero Start -->
-	<div class="hero-single">
+	<div class="hero-singles">
 		<div class="wrapper">
 			<h1><?php the_archive_title(); ?></h1>
 		</div>
